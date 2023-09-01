@@ -1,0 +1,1 @@
+프로젝트를 진행하면서 해결했던 trouble shooting 과정을 기록
